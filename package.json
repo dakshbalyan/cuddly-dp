@@ -1,0 +1,17 @@
+{
+  "name": "local_whatsapp_webapp",
+  "version": "1.0.0",
+  "description": "Mobile-first static prototype for viewing an encrypted WhatsApp export locally in the browser.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "http-server web -p 4174"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

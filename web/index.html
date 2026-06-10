@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#1f2c34">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Us">
+    <title>Us</title>
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="./icons/icon-152.png">
+    <link rel="apple-touch-icon" sizes="167x167" href="./icons/icon-167.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app-shell" aria-live="polite">
+      <section id="unlock-view" class="unlock-view">
+        <div class="unlock-card">
+          <p class="eyebrow">Private archive</p>
+          <h1>Our WhatsApp memories</h1>
+          <p class="unlock-copy">
+            Choose the encrypted archive from email, enter the passphrase from our call, and everything opens only on this device.
+          </p>
+
+          <label class="field">
+            <span>Encrypted archive</span>
+            <input id="archive-input" type="file" accept=".enc,.json,application/json,application/octet-stream">
+          </label>
+
+          <label class="field">
+            <span>Passphrase</span>
+            <input id="passphrase-input" type="password" autocomplete="current-password" inputmode="text">
+          </label>
+
+          <button id="unlock-button" class="primary-button" type="button">Unlock chat</button>
+          <p id="unlock-status" class="status-text" role="status"></p>
+        </div>
+      </section>
+
+      <section id="chat-view" class="chat-view" hidden>
+        <header class="chat-header">
+          <button id="lock-button" class="icon-button" type="button" aria-label="Lock archive">&lt;</button>
+          <div class="avatar" aria-hidden="true">
+            <img src="./avatars/1000272480.png" alt="" width="38" height="38" decoding="async">
+          </div>
+          <div class="chat-title">
+            <strong id="contact-name">Daksh 🫄🏻</strong>
+            <span id="chat-meta">Encrypted local archive</span>
+          </div>
+          <div class="header-actions">
+            <button id="search-toggle" class="icon-button search-icon" type="button" aria-label="Search messages">
+              <span aria-hidden="true"></span>
+            </button>
+          </div>
+        </header>
+
+        <form id="search-bar" class="search-bar" hidden>
+          <input id="search-input" type="search" placeholder="Search" autocomplete="off">
+          <span id="search-count" class="search-count"></span>
+        </form>
+
+        <div id="message-list" class="message-list" aria-label="Messages"></div>
+      </section>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
